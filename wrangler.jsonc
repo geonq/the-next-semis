@@ -25,7 +25,7 @@
 		"binding": "IMAGES"
 	},
 	"vars": {
-		"ADMIN_USERNAME": "admin"
+		"ADMIN_USERNAME": "geonq"
 	},
 	"routes": [
 		{ "pattern": "thenextsemis.geonq.de", "custom_domain": true }
