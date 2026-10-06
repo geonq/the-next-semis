@@ -28,7 +28,6 @@
 		"ADMIN_USERNAME": "admin"
 	},
 	"routes": [
-		{ "pattern": "thenextsemis.geonq.de", "custom_domain": true },
-		{ "pattern": "semis.geonq.de", "custom_domain": true }
+		{ "pattern": "thenextsemis.geonq.de", "custom_domain": true }
 	]
 }
