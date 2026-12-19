@@ -1,4 +1,6 @@
-# The Next Semis
+#Agents: read `CODEMAP.md` first to find where code lives and how to verify it; update it in the same PR when files move (`node scripts/check-codemap.mjs` fails on stale paths).
+
+ The Next Semis
 
 An Edge-native portfolio and research dashboard deployed on Cloudflare Workers, built around one question: **where is the next AI-scale industry boom forming, and can I get there before the consensus does?**
 
